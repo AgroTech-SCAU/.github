@@ -12,36 +12,27 @@
 
 ## 🚀 项目导航
 
-项目编号对应第五届项目安排；“待补充公开仓库”表示尚未登记公开入口
+项目名称和顺序依据飞书第五届《项目安排》的「项目总览」
 
-| 编号 | 项目名称                           | GitHub                                                       |
-| ---- | ---------------------------------- | ------------------------------------------------------------ |
-| 1 | 樱桃番茄采摘机器人 | 见以下子项目 |
-| 1.1 | 番茄—导航 | [agt_navigation_v3](https://github.com/Aldoubt/agt_navigation_v3)（个人仓库） |
-| 1.2 | 番茄—视觉 | [Tomato-Perception](https://github.com/AgroTech-SCAU/Tomato-Perception) |
-| 1.3 | 番茄—控制 | [Tomato-Manipulation](https://github.com/AgroTech-SCAU/Tomato-Manipulation) |
-| 1.4 | 番茄—拨叶采摘 | 待补充公开仓库 |
-| 2 | 手眼标定通用系统 | [Handeye-Calibration-App](https://github.com/AgroTech-SCAU/Handeye-Calibration-App) |
-| 3 | 串联机械臂动力学控制内核 | [SerialArm-Core](https://github.com/Kaede-Rei/SerialArm-Core)（个人仓库） |
-| 4 | 农业机器人系统集成框架 | [AT-System-Integration](https://github.com/AgroTech-SCAU/AT-System-Integration) |
-| 5 | 农业机器人轮轨一体式底盘 | [Wheel-Rail-Integrated-Chassis](https://github.com/AgroTech-SCAU/Wheel-Rail-Integrated-Chassis) |
-| 6 | 巡检相机云台／相机识别 | [Three-Axis-Stabilized-Gimbal](https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal) |
-| 7 | 农业具身双臂协作采摘／分拣平台 | 待补充公开仓库 |
-| 8 | 温室果实篮筐转运辅助装置 | 待补充公开仓库 |
-| 9 | 八角相关技术研发 | 待补充公开仓库 |
-| 10 | 辣椒深度融合多光谱识别 | 待补充公开仓库 |
-| 11 | 荔枝花视觉识别 | [LycheeFlower-Vision](https://github.com/AgroTech-SCAU/LycheeFlower-Vision) |
-| 12 | 茶叶双臂遥操作系统 | [Tea-Picking-Dual-Arm](https://github.com/AgroTech-SCAU/Tea-Picking-Dual-Arm) |
-| 13 | AI 运动视觉跟随小车 | [AI_Vision_Tracking_Car](https://github.com/AgroTech-SCAU/AI_Vision_Tracking_Car) |
-| 14 | 柔性农业采摘夹爪 | 待补充公开仓库 |
-| 15 | 辣椒分拣摆轮 | 待补充公开仓库 |
-| 16 | 舵轮轮腿底盘 | 待补充公开仓库 |
-| 17 | 三维扫描仪 | [AT-AgriSense360_ws](https://github.com/AgroTech-SCAU/AT-AgriSense360_ws) |
-| 18 | 无人机研发 | 待补充公开仓库 |
-| 19 | 桌面汉堡双臂 | 待补充公开仓库 |
-| 20 | MicroDuck 复刻＋扩展 | 待补充公开仓库 |
-| 21 | 双七轴仿人形机械臂 | 待补充公开仓库 |
-| 22 | 多相机同步数据集采集工具 | 待补充公开仓库 |
+| 项目大类 | 项目名称 | GitHub |
+| --- | --- | --- |
+| 采摘机器人 | 茶叶 | [Tea-Picking-Dual-Arm](https://github.com/AgroTech-SCAU/Tea-Picking-Dual-Arm) |
+| 采摘机器人 | 末端工具 | -- |
+| 采摘机器人 | 具身 | -- |
+| 标准化底盘 | 轮轨 | [Wheel-Rail-Integrated-Chassis](https://github.com/AgroTech-SCAU/Wheel-Rail-Integrated-Chassis) |
+| 标准化底盘 | 差速 | -- |
+| 标准化底盘 | 轮腿+舵轮轮组 | -- |
+| 巡检机器人 | 云台 | [Three-Axis-Stabilized-Gimbal](https://github.com/AgroTech-SCAU/Three-Axis-Stabilized-Gimbal) |
+| 巡检机器人 | 转运 | -- |
+| 巡检机器人 | 巡检机器人 | [Inspection-Robot](https://github.com/AgroTech-SCAU/Inspection-Robot) |
+| 其他 | 荔枝花 | [LycheeFlower-Vision](https://github.com/AgroTech-SCAU/LycheeFlower-Vision) |
+| 其他 | 无人机 | -- |
+| 其他 | 三维扫描仪 | [Handheld-scanner](https://github.com/AgroTech-SCAU/Handheld-scanner) |
+| 其他 | 多相机采集工具 | -- |
+| 其他 | 3DGS重建花/叶型 | -- |
+| 其他协作项目 | AI 运动视觉跟随小车 | [AI_Vision_Tracking_Car](https://github.com/AgroTech-SCAU/AI_Vision_Tracking_Car) |
+| 其他协作项目 | 桌面汉堡双臂 | -- |
+| 其他协作项目 | MicroDuck 复刻＋扩展 | -- |
 
 ---
 
@@ -78,7 +69,7 @@
 
 | 信息 | 维护位置 |
 | --- | --- |
-| 当前项目、负责人、协作者、当前版本、下一步目标与人员需求 | 飞书第五届《项目安排》 |
+| 当前项目、负责人、协作者与人员需求 | 飞书第五届《项目安排》的「项目总览」 |
 | 历史各届项目与人员安排 | 飞书各届历史记录；第四届独有项目按已结项历史项目查阅 |
 | 成员登记、GitHub 账号映射、Team / Repository 权限申请与内部协作规则 | `.github-private` 成员工作台（需成员权限） |
 | 代码、技术文档、Issue、PR、技术规划与 Release | 各项目 GitHub 仓库 |
